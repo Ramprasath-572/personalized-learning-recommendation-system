@@ -237,36 +237,46 @@ st.divider()
 # =====================================
 # RECOMMENDATIONS
 # =====================================
+# =====================================
 st.subheader("🤖 Recommended Courses")
+
+level = st.selectbox(
+    "🎓 Choose Your Learning Level",
+    ["Beginner", "Intermediate", "Advanced"]
+)
 
 if st.button("Get Recommendations"):
 
     result = recommend(course)
 
     if result is None:
-
-        st.error(
-            "No recommendations found."
-        )
+        st.error("No recommendations found.")
 
     else:
 
-        st.dataframe(
-            result[
-                [
-                    "title",
-                    "platform",
-                    "level",
-                    "rating",
-                    "Hybrid Score"
-                ]
-            ],
-            use_container_width=True
-        )
+        result = result[
+            result["level"] == level
+        ]
+
+        if result.empty:
+            st.warning("No courses available for this level.")
+
+        else:
+            st.dataframe(
+                result[
+                    [
+                        "title",
+                        "platform",
+                        "level",
+                        "rating",
+                        "Hybrid Score"
+                    ]
+                ],
+                use_container_width=True
+            )
 
 st.divider()
-
-# =====================================
+=======================================
 # LEARNING PATH
 # =====================================
 st.subheader("📚 Personalized Learning Path")
