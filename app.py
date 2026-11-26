@@ -190,10 +190,20 @@ st.divider()
 # =====================================
 # COURSE SELECTION
 # =====================================
-course = st.selectbox(
-    "📚 Select a Course",
-    sorted(df["title"].unique())
-)
+# COURSE SEARCH
+search = st.text_input("🔍 Search courses by name")
+
+courses = sorted(df["title"].unique())
+
+if search:
+    courses = [c for c in courses if search.lower() in c.lower()]
+
+if not courses:
+    st.warning("No courses found. Try another keyword.")
+    st.stop()
+
+course = st.selectbox("📚 Select a Course", courses)
+
 
 selected = df[
     df["title"] == course
