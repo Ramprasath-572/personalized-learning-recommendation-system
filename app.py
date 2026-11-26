@@ -254,9 +254,9 @@ if st.button("Get Recommendations"):
 
     else:
 
-        result = result[
-            result["level"] == level
-        ]
+          result = result[
+    result["level"].str.lower() == level.lower()
+]
 
         if result.empty:
             st.warning("No courses available for this level.")
