@@ -7,8 +7,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 # PAGE CONFIG
 # =====================================
 st.set_page_config(
-    page_title="Personalized Learning Recommendation System",
-    page_icon="🎓",
+page_title="SkillPath AI - Smart Course Recommender",
+    page_icon="🚀",
     layout="wide"
 )
 
