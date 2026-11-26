@@ -1,74 +1,54 @@
-# 🎓 Personalized Learning Recommendation System
+# SkillPath AI – Personalized Learning Recommendation System
 
-## 🌐 Live Demo
-👉 https://personalized-learning-recommendation-system-6zwtvqxj8uonyo2xug.streamlit.app/
+Problem Statement
 
----
+Students often struggle to choose suitable online courses because there are many learning resources available. Choosing the wrong course can waste time and make learning difficult.
 
-## 📌 Project Overview
+Proposed Solution
 
-This project is an AI-powered Personalized Learning Recommendation System that suggests courses based on user interests, skills, and learning level.
+SkillPath AI recommends suitable courses based on the student's interests and learning level. It helps students find relevant learning resources quickly.
 
-It uses Machine Learning techniques (TF-IDF and Cosine Similarity) to recommend similar courses and generate a personalized learning path.
+Features
 
----
+- Search courses by name
+- Personalized course recommendations
+- Beginner, Intermediate and Advanced learning levels
+- Course ratings and platform details
+- Learning resource selection
 
-## 🚀 Features
+Machine Learning Algorithms
 
-- Course recommendation based on similarity
-- Hybrid ranking (content + rating)
-- Personalized learning path (Beginner → Advanced)
-- Interactive Streamlit web app
-- Real-time recommendations
+- TF-IDF (Text Feature Extraction)
+- Cosine Similarity (Content Similarity)
+- Hybrid Recommendation (Similarity Score and Rating)
 
----
-
-## 🧠 Tech Stack
+Technologies Used
 
 - Python
 - Streamlit
 - Pandas
 - Scikit-learn
-- TF-IDF Vectorization
-- Cosine Similarity
+- Machine Learning
 
----
+How It Works
 
-## ⚙️ How It Works
+1. The student searches and selects a course.
+2. The system analyzes course information using TF-IDF.
+3. Cosine Similarity finds related courses.
+4. Recommendations are ranked using similarity and ratings.
+5. Students filter recommendations by learning level.
 
-1. User selects a course  
-2. Features are combined (title + skills + level)  
-3. TF-IDF converts text into vectors  
-4. Cosine similarity finds similar courses  
-5. Top recommendations are displayed  
+Project Outcome
 
----
+SkillPath AI helps students discover relevant learning resources and choose a suitable learning path efficiently.
 
-## 📁 Project Structure
+Original Project
 
-app.py  
-data_preprocessing.py  
-final_courses_dataset.csv  
-requirements.txt  
+This project is customized and extended from an existing open-source course recommendation project. Original source: https://github.com/kondreddyvikhila/personalized-learning-recommendation-system
 
----
+My Modifications
 
-## 🚀 How to Run Locally
-
-pip install -r requirements.txt  
-streamlit run app.py  
-
----
-
-## 👨‍💻 Author
-
-Vikhila Kondreddy  
-
----
-
-## ⭐ Future Improvements
-
-- Add user login system  
-- Improve recommendation accuracy  
-- Add feedback-based learning  
-- Deploy with database integration  
+- Customized project branding to SkillPath AI
+- Added course search functionality
+- Added learning-level filtering
+- Improved the interface for students
